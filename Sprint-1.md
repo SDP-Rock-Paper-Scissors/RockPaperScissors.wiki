@@ -1,12 +1,13 @@
 ### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))
 
-* Create most of the necessary models (`User`, `FriendRequest`, `Game`, `Round`, `Hand`) (4h)
+* Create most of the necessary models (`User`, `FriendRequest`, `Game`, `Round`, `Hand`) ([#23](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/pull/23)) 
 * Study different ways of serializing (`kotlinx.serialization`, `Moshi`, `Gson`)
   * After studying it, none of them seems to offer needed serialization (`DataClass <-> Map<String, Any>`).
     Thus opted for the simplest solution: let Firebase serialize the models.
     This loses lots of customization opportunities, but seems the easiest.
     (4h)
-* Add Firebase support and register it in the Firebase Console. (<1h)
+* Add Firebase support and register it in the Firebase Console. ([#14](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/pull/14))
+* Minor changes ([#4](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/pull/4), [#20](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/pull/20))
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
 
