@@ -1,4 +1,12 @@
-### Gaëtan ([@gaetschwartz](https://github.com/gaetschwartz))
+### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))
+
+* Create most of the necessary models (`User`, `FriendRequest`, `Game`, `Round`, `Hand`) (4h)
+* Study different ways of serializing (`kotlinx.serialization`, `Moshi`, `Gson`)
+  * After studying it, none of them seems to offer needed serialization (`DataClass <-> Map<String, Any>`).
+    Thus opted for the simplest solution: let Firebase serialize the models.
+    This loses lots of customization opportunities, but seems the easiest.
+    (4h)
+* Add Firebase support and register it in the Firebase Console. (<1h)
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
 
