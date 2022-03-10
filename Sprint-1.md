@@ -17,3 +17,6 @@
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino))
 
 ### Jinglun Pan ([@panadax](https://github.com/panadax))
+* Learn Basic Kotlin Programming language, Android Development, and GitHub collobration. (2h)
+* Design and develop Personal statistics and the corresponding match detail page after click. (6h)
+
