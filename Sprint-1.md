@@ -1,5 +1,3 @@
-# Sprint 1
-
 ### Gaëtan ([@gaetschwartz](https://github.com/gaetschwartz))
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
