@@ -10,7 +10,7 @@
 * Minor changes ([#4](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/pull/4), [#20](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/pull/20))
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))  (Scrum Master)
-Created basic game page UI ([#17])(https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/pull/17) (9h)
+Created basic game page UI ([#17])(https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/pull/17) and tests for them.(9h)
 It took me more time than I estimated (most because of not being familiar with topics and learning) 
 e.g. I had to change the button types from image buttons to radio buttons because they needed to be mutually exclusive.\
 I didn't manage to complete the second task (game simulation).
@@ -24,4 +24,8 @@ I didn't manage to complete the second task (game simulation).
 ### Jinglun Pan ([@panadax](https://github.com/panadax))
 * Learn Basic Kotlin Programming language, Android Development, and GitHub collobration. (2h)
 * Design and develop Personal statistics and the corresponding match detail page after click. (6h)
+
+Overview/Summary
+During this week we implemented most of the tasks assumed. Though we had trouble merging them, there are some points that need more testing.
+
 
