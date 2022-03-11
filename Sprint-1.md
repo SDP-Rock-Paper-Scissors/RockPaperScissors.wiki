@@ -23,6 +23,9 @@ I didn't manage to complete the second task (game simulation).
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
 
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino))
+* Added firebase authentication and tokens generated
+* Implemented authentication via Google 
+
 
 ### Jinglun Pan ([@panadax](https://github.com/panadax))
 * Learn Basic Kotlin Programming language, Android Development, and GitHub collobration. (2h)
