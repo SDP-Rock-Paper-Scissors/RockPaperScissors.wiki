@@ -16,6 +16,9 @@ e.g. I had to change the button types from image buttons to radio buttons becaus
 I didn't manage to complete the second task (game simulation).
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060))
+* Do a tutorial on Android UI and about the basics of Kotlin. 
+* Implement a basic navigation drawer layout and adapt it to our needs.
+
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
 
