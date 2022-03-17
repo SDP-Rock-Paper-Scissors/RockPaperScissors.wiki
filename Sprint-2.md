@@ -4,7 +4,7 @@
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060))
 
-This week I have been implementing some tests for the navigation UI ([#26](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/issues/26)). This task was a lot less time-intensive than I thought. So I worked on a way to unify the UI. For this, I started using Figma. I did not managed to finish the design, but what exists of It can be seen (here(https://www.figma.com/file/iemSUyMYXRUDqMuqkRIXgZ/SDP?node-id=0%3A1)).
+This week I have been implementing some tests for the navigation UI ([#26](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/issues/26)). This task was a lot less time-intensive than I thought. So I worked on a way to unify the UI. For this, I started using Figma. I did not managed to finish the design, but what exists of It can be seen ([here](https://www.figma.com/file/iemSUyMYXRUDqMuqkRIXgZ/SDP?node-id=0%3A1)).
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
 
