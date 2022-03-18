@@ -16,7 +16,7 @@ I still underestimated how much time it would take to do my tasks. I also strugg
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino)) (Scrum Master)
 
 ### Jinglun Pan ([@panadax](https://github.com/panadax))
-I continue working with the statistics page, which should be changed from "activity" to "fragment". Also, I add a spinner element for "mode filter" and more unit tests for the "STATS" moudule. During the development, though I was stuck into trouble with a problem about frame layout for many hours, fortunately, with the help of nice teammates, I solved it. 
+I continue working with the statistics page, which should be changed from "activity" to "fragment". Also, I add a spinner element for "mode filter" and more unit tests for the "STATS" module. During the development, though I was stuck into trouble with a problem about frame layout for many hours, fortunately, with the help of nice teammates, I solved it. 
 
 
 
