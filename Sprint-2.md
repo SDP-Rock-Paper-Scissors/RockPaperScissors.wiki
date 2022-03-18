@@ -4,6 +4,7 @@
 - Think, write, and correct the [matchmaking proposal](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/blob/feat/matchmaking/docs/MATCHMAKING_PROPOSAL.md) (4h)
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
+I've been working on transforming the game activity into a fragment. Then I moved to the game simulation but the task turned out to be far more complex that I expected (e.g. counter in the background to signalize the game start), I haven't finished it. I'd like to continue to work on that next week. I've also spent some time trying to trace a bug that appeared on my branch.
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060))
 
