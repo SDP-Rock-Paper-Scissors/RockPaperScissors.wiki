@@ -11,6 +11,7 @@ I've been working on transforming the game activity into a fragment. Then I move
 This week I have been implementing some tests for the navigation UI ([#26](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/issues/26)). This task was a lot less time-intensive than I thought. So I worked on a way to unify the UI. For this, I started using Figma. I did not managed to finish the design, but what exists of It can be seen ([here](https://www.figma.com/file/iemSUyMYXRUDqMuqkRIXgZ/SDP?node-id=0%3A1)). I also lost time, because we decided to change the navigation layout from a navigation drawer to bottom navigation.
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
+I still underestimated how much time it would take to do my tasks. I also struggled with planning my time well for this project because I'm also working on 2 other projects so I was very rushed and didn't get to complete everything that I wanted to. However, I'm glad because I feel like I have a good base to work with and that next week I can accomplish more.
 
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino)) (Scrum Master)
 
