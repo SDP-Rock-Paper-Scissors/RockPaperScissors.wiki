@@ -14,6 +14,7 @@ This week I have been implementing some tests for the navigation UI ([#26](https
 I still underestimated how much time it would take to do my tasks. I also struggled with planning my time well for this project because I'm also working on 2 other projects so I was very rushed and didn't get to complete everything that I wanted to. However, I'm glad because I feel like I have a good base to work with and that next week I can accomplish more.
 
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino)) (Scrum Master)
+This week I finished writing a nice abstraction for the authenticator, which has not been easy since I had to change all the code to a callback based approach. Also I connected all the branches together to have a working demo. Fixed bugs in some tests and tested correctly the authentication system.
 
 ### Jinglun Pan ([@panadax](https://github.com/panadax))
 I continue working with the statistics page, which should be changed from "activity" to "fragment". Also, I add a spinner element for "mode filter" and more unit tests for the "STATS" module. During the development, though I was stuck into trouble with a problem about fragment transition and communication for many hours, fortunately, with the help of nice teammates and stackoverflow, I solved it. Thanks!
