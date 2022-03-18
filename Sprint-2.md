@@ -3,7 +3,7 @@
 - Try to fix the JaCoCo bug where it doesn't take in account the unit tests (4h)
 - Think, write, and correct the [matchmaking proposal](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/blob/feat/matchmaking/docs/MATCHMAKING_PROPOSAL.md) (4h)
 
-### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))  (Scrum Master)
+### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060))
 
@@ -11,7 +11,7 @@ This week I have been implementing some tests for the navigation UI ([#26](https
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
 
-### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino))
+### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino)) (Scrum Master)
 
 ### Jinglun Pan ([@panadax](https://github.com/panadax))
 
