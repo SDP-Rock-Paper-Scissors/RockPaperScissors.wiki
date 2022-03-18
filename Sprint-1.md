@@ -21,6 +21,7 @@ I didn't manage to complete the second task (game simulation).
 
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
+* I planned for my task to take 5 hours initially but it took way longer, such that I had to bring over to the next sprint as well to complete it. It took so long because a lot of time was spent trying to learn new things and getting familiar with Android Studio and all of its features.
 
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino))
 * Added firebase authentication and tokens generated
