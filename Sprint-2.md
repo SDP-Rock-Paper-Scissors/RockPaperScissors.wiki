@@ -1,5 +1,8 @@
 ### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))
 
+- Try to fix the JaCoCo bug where it doesn't take in account the unit tests (4h)
+- Think, write, and correct the [matchmaking proposal](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/blob/feat/matchmaking/docs/MATCHMAKING_PROPOSAL.md) (4h)
+
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))  (Scrum Master)
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060))
