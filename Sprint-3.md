@@ -8,7 +8,7 @@ I also implemented the result screens in sigma.
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060))
 
-In this Sprint I worked mostly on the implementation of a Figma model. This took way more time than I expected. UX design takes time, who would have thought! Maybe I should have used my time better on learning more of the backend and coding tasks. 
+In this Sprint I worked mostly on the implementation of a Figma model. This took way more time than I expected. UX design takes time, who would have thought! Maybe I should have used my time better on learning more of the backend and coding tasks. Next, I will work on changing the Navigation element to bottom navigation and look into options for how to use some sensors for our app. Either vision for detecting hands or GPS for locating close players. 
 
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
