@@ -12,6 +12,7 @@ In this Sprint I worked mostly on the implementation of a Figma model. This took
 
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
+This sprint, I wanted to have a fully connected and functioning friend's page to showcase during the demo. However, due to a frustrating issue with github, I was delayed a lot and was not able to complete much. My inexperience with github and the various components of android studio definitely did not help. So, as for my intended outcomes, I missed the mark.
 
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino)) (Scrum Master)
 
