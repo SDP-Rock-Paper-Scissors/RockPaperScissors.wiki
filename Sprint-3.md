@@ -19,5 +19,7 @@ This week I worked on a problem that made impossible for the other people in my 
 
 ### Jinglun Pan ([@panadax](https://github.com/panadax))
 
+In this sprint, I mainly worked on Firebase Database, which I am not familiar with at all. I have designed a database structure and mocked corresponding data for the STATS module. please refer to [here](https://console.firebase.google.com/project/rps-sdp/firestore/data/~2Fmatches~2FzA306cEY0NLuMOLuBuXK). At the beginning, I encountered trouble in firebase authentication, but with the help of @Leonardo, I can set the environment up to link properly. Another problem is the Firebase Database loads data asynchronously so that  I cannot return something now that hasn't been loaded yet. In other words, you cannot simply create a global variable and use it outside method because it will always be null. Fianlly I found a solution to create callback interface to make it.
+
 
 Overview/Summary
