@@ -3,6 +3,8 @@
 I worked on implementing the cloud functions as described in my proposal. This took more time than originally estimated as I had an issue with install Node on Windows and had to remember how to code in TypeScript. I also took some time (2h) to think more aobut our server architecture, and different issues we might encounter (synchronization, parallelism, etc). 
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
+I worked on the game simulation. It includes playing with the computer and then displaying the win/lose/draw. It's really simplified version (has a few shortcuts, it supports only one round game, and doesn't use the models - they, in my view, need changes). I had trouble with data binding and using it (especially group radio buttons that were included and I still have to figure it out) and I think I need to learn live data for score updates during the game along with the rounds. In the next week, I'll collaborate on the game model and round model. I'll also work on polishing up and solving temporal solutions.
+I also implemented the result screens in sigma.
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060))
 
