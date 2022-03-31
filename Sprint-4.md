@@ -12,6 +12,8 @@ This week I changed the Navigation of the app from a side drawer to bottom navig
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
 
+I tried to implement some simple button logic for the friend's page. After which I tried to write tests for my code. I spent a lot of time on SDP this week but it is not reflected in the work because it was spent trying to learn how to write tests. I found it very difficult because I could not figure out how to tweak the tutorials such that they would work on my code. I find it very frustrating not being able to merge my feature into the main branch for yet another week. I am going to spend some more time on it this weekend and hopefully I finish my testing and do a successful PR so you can finally see my feature live next week.
+
 
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino))
 
