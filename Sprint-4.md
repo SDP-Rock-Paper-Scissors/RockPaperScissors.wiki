@@ -1,4 +1,6 @@
 ### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))
+I took time to explain to members of the team how to the proposal worked, what it implied as well as clarify/debate on some aspects of it. I also started and almost finished working on a game service that will manage the game on the device, as well. Thanks to a question by Jinglun, I realized we also needed to a clear way to access our different Repositories and Services, so I looked into DI (dependency injection) for Android. Being not familiar with it, I took quite some time to try and learn Dagger and Hilt. After to installing and trying Dagger and Hilt for a few hours, I felt like it would be too hard to explain to the team and ultimately use. I thus opted for a simple hand-made Service Locator. 
+The matchmaking PR will probably be ready this weekend, once we all make sure we agree and understand the proposal, as some still didn't really review it before now.
 
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
