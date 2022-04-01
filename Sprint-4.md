@@ -2,7 +2,7 @@
 
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
-
+I got acquainted in detail with the matchmaking proposal, did a massive review because it was also affecting the part of my code and is important in general. Then I move to my game simulation part (reflecting user rock, paper, scissor choices and letting them fight against a computer). I had troubles with fragment communication (home fragment - the one you choose the game type and game fragment). I implemented a shared ViewModel, which I had to learn about because my previous naive methods failed. It still has room for improvement - tests and logic decopling which I'll work on.
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060)) 
 
