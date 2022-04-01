@@ -16,7 +16,10 @@ I tried to implement some simple button logic for the friend's page. After which
 
 
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino))
-
+- Implemented profile page to show database synchronisation
+- Tested profile page  
+- Studied a way to easily share a state with all fragments. Check `ui.profile.profileFragment` to see how it works.
+- Modified previous implementations of login and firebase references to accomodate user state into the app
 
 ### Jinglun Pan ([@panadax](https://github.com/panadax))  (Scrum Master)
  
