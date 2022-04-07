@@ -13,7 +13,12 @@ Furthermore, I looked into the options we have to interpret the imagestream to e
 
 
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino))
-
+This week I started working on making the app usable offline. My goals are:
+- Able to skip login if already done once without having to ask firebase (**DONE**)
+- Able to get my user details (**DONE**)
+- Able to view the scoreboard
+- Able to view statistics
+- Able to view friends list
 
 ### Jinglun Pan ([@panadax](https://github.com/panadax))
 
