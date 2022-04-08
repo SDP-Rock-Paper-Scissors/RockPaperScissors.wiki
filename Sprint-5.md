@@ -1,4 +1,6 @@
-### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))  (Scrum Master)
+### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz)) (Scrum Master)
+
+Implemented the settings page, as well as some utilities in it. Changed the global theme to a prettier theme, and added Dark mode support. I also helped members fixing their different PRs (Adam, Bahr, Silvio, Jinglun). I first had to take some time to learn Android UI and didn't really like it.
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
 
