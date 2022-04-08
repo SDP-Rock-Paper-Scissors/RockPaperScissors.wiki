@@ -24,6 +24,6 @@ This week I started working on making the app usable offline. My goals are:
 
 ### Jinglun Pan ([@panadax](https://github.com/panadax))
 
-
+For this sprint, I finished implementing the database fetching of statistics page and game details page with the latest logic and data structure of game service. Thanks to the code review, I refactored my code to make it maintainable and avoid duplicated reinventing of wheels. Again, I really appreciate the help from all team members to make our project better. 
 
 
