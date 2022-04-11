@@ -3,6 +3,7 @@
 Implemented the settings page, as well as some utilities in it. Changed the global theme to a prettier theme, and added Dark mode support. I also helped members fixing their different PRs (Adam, Bahr, Silvio, Jinglun). I first had to take some time to learn Android UI and didn't really like it.
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
+During this week I was working on the refactoring of the Game Simulation. To be aligned with the available interface and made changes. I encountered many problems. Firstly the code that I had to adjust my version was hard for me to understand, another thing that I haven't finished was testing a function running as a coroutine. I couldn't find a that would be working. 
 
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060)) 
