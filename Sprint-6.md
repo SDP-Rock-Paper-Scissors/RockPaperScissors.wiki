@@ -1,7 +1,7 @@
 ### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
-
+This week, I've finished the tests for the game simulation and I've been working on displaying opponents' moves. I decided to change the images to radio buttons (for theme consistency with the user choices) but don't let the user click on them. The implementation itself wasn't hard but figuring out that solution took some time. In the next week, I plan on supporting the re-play mode and multi-round game.
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060))
 For this week I implemented an ML pipeline to identify the pose of rock paper or scissors. For this, I took a dataset with images of the three poses and trained a TF lite model on it. This model was then integrated into the app. Which was really challenging for me and took some time. I did not have time to implement testing, therefore I left the pull request as a draft ([PR 72](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/pull/72)). In the next week I will improve the model with more images and implement testing. 
