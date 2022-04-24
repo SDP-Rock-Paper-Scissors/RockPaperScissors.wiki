@@ -3,7 +3,8 @@
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
 
 
-### Silvio Müller ([@aladin6060](https://github.com/aladin6060)) 
+### Silvio Müller ([@aladin6060](https://github.com/aladin6060))
+For this week I implemented an ML pipeline to identify the pose of rock paper or scissors. For this, I took a dataset with images of the three poses and trained a TF lite model on it. This model was then integrated into the app. Which was really challenging for me and took some time. I did not have time to implement testing, therefore I left the pull request as a draft ([PR 72](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/pull/72))
  
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))(Scrum Master)
