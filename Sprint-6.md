@@ -12,7 +12,7 @@ For this week I implemented an ML pipeline to identify the pose of rock paper or
 This week I wanted to integrate the friend's page with the database. I spent a lot of time trying to understand how the connection can be established and how communication between the database and the application happened. I was still unable to figure out how to utilise the various methods specifically for my needs. I also was unable to spend much time on the project this week because of a mid term. So I spent about 5h researching instead of the usual 8h+. For the coming week, I will be seeking help from my group mates who are more well versed with firebase and will aim to connect the friend's page with it. I hope to show successfully a friend request, your current friends and all their statistics. I predict it should be doable with 8h of work. 
 
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino))
-
+For this week I wanted to improve offline capabilities of the application and refactor the code to support better asynchronous calls. The implementation was changed multiple times because every time I came up with a solution after 2 minutes I didn't like it, but in the end I got a working system to handle data when offline (including a serialization for complex java objects)
 
 ### Jinglun Pan ([@panadax](https://github.com/panadax)) 
 
