@@ -13,7 +13,7 @@ Furthermore, I looked into the options we have to interpret the imagestream to e
  
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
-
+This week went a lot more smoothly than previous weeks. I was able to complete what I wanted to and merge it successfully. I also managed to complete writing test and get 100% coverage which was satisfying and relieving. 
 
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino))
 This week I started working on making the app usable offline. My goals are:
