@@ -1,6 +1,6 @@
 ### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))
 
-### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
+### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))(Scrum Master)
 
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060)) 
@@ -12,4 +12,5 @@ This week, I was still pretty overwhelmed with learning and trying to integrate 
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino))
 
 
-### Jinglun Pan ([@panadax](https://github.com/panadax))  (Scrum Master)
+### Jinglun Pan ([@panadax](https://github.com/panadax))  
+For this sprint, I have implemented data fetching for the Leaderboard module, and also with the reference of @Leonardo cache design logic, I also implement the leaderboard. Also with my experience with the stats module, I can design it as more modular and portable. During this sprint, I once stuck with the test writing but with help of @Gaetan who give me much useful advice to track and locate what make my test fail.  I really appreciate having all of our nice team players.
