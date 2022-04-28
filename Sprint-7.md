@@ -4,6 +4,7 @@
 
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060)) 
+I tried to implement some testing for the ML Pipeline and prepare the ML pipeline to be integrated into the game fragment. Sadly I could not accomplish these two tasks. The image labeller is complex, I am unsure how I can translate the requirements to code. I spent a lot of time this week on the project but did not make big progress. 
  
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
