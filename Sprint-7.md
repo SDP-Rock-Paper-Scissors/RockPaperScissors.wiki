@@ -1,4 +1,5 @@
 ### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))
+This sprint I was sick from wednesday until now. I worked on implementing a welcome screen as well as helping other members of the team. I forgot to actually submit a PR, so it's submitted late :( ([#98](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/pull/98)).
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))(Scrum Master)
 In this sprint, I fixed an overlapping UI fragment for a game fragment. I was also working on the multi-round game (with live data updates) and a new fragment at the end of the game. I got stuck a few times mostly because of the asynchronous nature of the code there which I had to incorporate (especially I had a problem with excluding the button clicks after the first click till the async action is finished). I haven't merged it because in the testing I need a UID that I am not able to get for testing (I get null and the code breaks). Next week I find a workaround for that and implement the play again functionality.
