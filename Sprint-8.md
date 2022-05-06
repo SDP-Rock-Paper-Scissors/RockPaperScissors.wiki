@@ -1,5 +1,7 @@
 ### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))
 
+This sprint I worked on adding support for multile games, helped quite a lot different members of the team, as well as fixed some major flaws in tests.
+
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak)) (Scrum Master)
 
 
