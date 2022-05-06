@@ -8,6 +8,7 @@ During this sprint, I was working on the play again button functionality = reset
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060)) 
  
+This sprint I implemented the feature, that the ml activity waits for three picture consecutive pictures with a confidence above 85%, then the found pose is returned with an intent.
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
 
