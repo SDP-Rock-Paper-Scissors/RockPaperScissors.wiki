@@ -1,6 +1,6 @@
 ### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))
 
-This sprint I worked on adding support for multiple games, helped quite a lot different members of the team, as well as fixed some major flaws in tests.
+This sprint I worked on adding support for multiple games, helped Bhar for friend requests for quite a while, as well as fixed some major flaws in tests.
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak)) (Scrum Master)
 During this sprint, I was working on the play again button functionality = resetting the state of the game while leaving some information. I also applied a few changes requested in the previous sprint. Next sprint I think I'll be working on the functionality to display the remaining time in case of a game that is time-limited.
