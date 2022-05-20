@@ -1,4 +1,5 @@
 ### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz)) (Scrum Master)
+This week, I implemented the matchmaking UI, as well as coordinated with Adam to make everything work together. I also implemented Safety Check, as well as worked on refactoring the codebase to fix issues mentionned in the code review.
 
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
