@@ -10,4 +10,6 @@ Welcome to the RockPaperScissors wiki!
 * [Sprint 6](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/wiki/Sprint-6)
 * [Sprint 7](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/wiki/Sprint-7)
 * [Sprint 8](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/wiki/Sprint-8)
+* [Sprint 9](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/wiki/Sprint-9
+9)
 * [Sprint 9 & 10](https://github.com/SDP-Rock-Paper-Scissors/RockPaperScissors/wiki/Sprint-9-&-10)
