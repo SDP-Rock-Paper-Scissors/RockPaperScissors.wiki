@@ -5,6 +5,7 @@
 I have been working on online game support. Firstly on the whole part though I had trouble working on the matchmaking (queue etc.), finally Gaetan provided that part of the code and I wrote the process excluding the queuing. Had troubles due to one function and manually testing and deleting the files on the firebase which was loborous.
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060)) 
+This week I still was working on the testing of ML-pipeline. Not everything is tested so far but I reached a limit of what we can do. I spent a lot of time on it but did not make that good of progress. Gaetan helped me to debug smaller problems. We decided that we would merge this pull request this week and if somebody has time he could improve the testing in a new task.
 
 
 ### Bhargav Venugopal ([@bhvrgav](https://github.com/bhvrgav))
