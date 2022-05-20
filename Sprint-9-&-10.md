@@ -1,8 +1,8 @@
-### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))
+### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz)) (Scrum Master)
 
 
 
-### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak)) (Scrum Master)
+### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
 
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060)) 
