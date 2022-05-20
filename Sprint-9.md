@@ -1,8 +1,8 @@
-### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))
+### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz)) (Scrum Master)
 
 
-### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak)) (Scrum Master)
-
+### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
+I have been working on online game support. Firstly on the whole part though I had trouble working on the matchmaking (queue etc.), finally Gaetan provided that part of the code and I wrote the process excluding the queuing. Had troubles due to one function and manually testing and deleting the files on the firebase which was loborous.
 
 ### Silvio Müller ([@aladin6060](https://github.com/aladin6060)) 
 
