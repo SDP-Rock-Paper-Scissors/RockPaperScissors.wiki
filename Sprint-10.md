@@ -12,6 +12,6 @@ Finally, I could work on something other than testing the ml-pipeline! So this w
 
 
 ### Leonardo Pennino ([@leonardopennino](https://github.com/leonardopennino))
-
+This week I fixed up my code and documented it (at least classes which will be used by others). I fixed a bug in TTT that caused the app to crash on draw and added other tests for it. I also worked in integrating TTT for statistics and leaderboard but that will be ready to merge later this week.
 
 ### Jinglun Pan ([@panadax](https://github.com/panadax))  
