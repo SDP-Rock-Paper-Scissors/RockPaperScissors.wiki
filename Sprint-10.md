@@ -1,6 +1,6 @@
 ### Gaëtan Schwartz ([@gaetschwartz](https://github.com/gaetschwartz))
 
-This week, I've been able to fix a few issues in the navigation, and revamp de profile to page to make prettier and more usable.
+This week, I've been able to fix a few issues in the navigation, and revamp de profile to page to make prettier and more usable. I also greatly improved the error handling in the app !
 
 ### Adam Narozniak ([@adam-narozniak](https://github.com/adam-narozniak))
 I've added a feature that lets you display the host and opponent names during the matches. Some time took me to try a few possibilities, firstly I tried to do an adapter, though I think that it's more suitable for long data (list/arrays) so I switched and made a simple implementation.
